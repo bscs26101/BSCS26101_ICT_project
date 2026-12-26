@@ -1,6 +1,6 @@
-﻿ICT CAPSTONE PROJECT - PART I
+ICT  PROJECT - PART I
 LAB 13: RAG-BASED CHATBOT 
-Name: Hafiz Muhammad Fahad Fiaz        Roll No: bscs-26053
+Name: Hijab Abid       Roll No: bscs-26101
 Instructor: Dr. Ibrahim Ghaznavi
 Date: 2/12/2026
 
@@ -9,9 +9,9 @@ Task 1:
 
 
 What I did: Signed in to GitHub, created a new repository and added a README file.
-Settings or values used: Repository name = bscs26053_ICT_project
+Settings or values used: Repository name = bscs26101_ICT_project
 Problems and fixes: i faced no error
-ne / describe any problem]Result: Repository created successfully.
+ Repository created successfully.
 
 
 Task 2: Create text file for API keys
@@ -297,4 +297,94 @@ Result: [add after pushing]
 SUMMARY - LAB 14
 ==================================================
 I moved the chatbot into a FastAPI backend with a simple web page and tested it. With the original guardrail, 5 of 6 test questions leaked how the chatbot works (mentioning the PDF, the context, or printing retrieved text). I then improved the guardrail prompt, but one recorded reply still named the PDF, so the guardrail needs one more fix and re-test before the work is complete.
+==================================================
+
+
+
+
+
+##################################################
+ICT CAPSTONE PROJECT - PART III
+LAB 15: DESIGNING THE FRONTEND AND GOING LIVE (DEPLOYMENT PHASE)
+Name: Hijab Abid        Roll No: bscs-26101
+Instructor: Dr. Ibrahim Ghaznavi
+##################################################
+
+NOTE: The lab says to write this entry by hand. Replace every [ ... ] below with your own words.
+
+
+Task 1: Open the project
+
+What I did: Opened my repo folder in Antigravity as the workspace and started the backend as in Lab 14.
+Problems and fixes: [write here]
+Result: [what the old page looked like]
+
+
+Task 2: Write my prompt
+
+What I asked Antigravity (write your exact prompt): [paste your prompt]
+Must include: clean and creative look; HTML, CSS and JavaScript in separate files (index.html, style.css, script.js); no backend file changed.
+Result: [what the agent created]
+
+
+Task 3: Review before accepting
+
+What I did: Read the plan and changes before accepting. Rule: Antigravity may only change files inside the public folder.
+Did it try to change any file outside public? [Yes/No - if yes, which file, and I rejected it]
+Checked that index.html has no CSS or JavaScript inside it: At first yes. Later I embedded them into index.html to fix a 404 error (see Part B).
+
+
+Task 4: Improve it
+
+What I asked Antigravity to change, one at a time: I changed the colour template many times until I liked the look. [add any other changes you asked for]
+Three things I changed myself by editing the files: 
+  1. [file, what I changed]
+  2. [file, what I changed]
+  3. [file, what I changed]
+
+
+Part B: Test locally
+
+Opened http://127.0.0.1:8000 and refreshed with Ctrl+Shift+R.
+Page shows my design (colours and fonts applied): [Yes/No]
+I can send a question and get an answer: [Yes/No]
+Problems and fixes: I faced a 404 error. I fixed it by embedding the CSS and JavaScript directly into public/index.html. main.py and all other files outside public/ were left completely untouched.
+
+
+Part C: Push to GitHub
+
+git status showed only files inside public/ changed, and .env and .venv did not appear: [Yes/No]
+Commands: git add public / git commit -m "Lab 15: frontend design" / git push
+public on GitHub has my three files, and main.py and requirements.txt are in the main folder: [Yes/No]
+Problems and fixes: [write here]
+
+
+Tasks 5-9: Deploy on Vercel
+
+Account: Hobby plan, signed in with GitHub.
+Project name: [name]
+Framework preset shown: [FastAPI / Other - if Other, what I checked]
+Environment variables added (names only, never the values): GROQ_API_KEY, PINECONE_API_KEY, INDEX_NAME, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN
+Deployment result: [success or error]
+Problems and fixes: [write here, e.g. typo in a variable name]
+
+
+Task 10: Test the live site
+
+Live link: [paste Vercel link]
+Question I asked: [question]
+Answer: [short description]
+Follow-up test (known limitation: the chatbot may forget earlier messages on Vercel): I asked [follow-up question] and it [remembered / forgot].
+
+
+What went wrong and how I fixed it
+
+1. I faced a 404 error. I fixed it by embedding the CSS and JavaScript directly into public/index.html, without touching main.py or any file outside public/.
+2. My Antigravity usage limit was reached during the work. [write how you continued, e.g. waited for the limit to reset or finished the changes by editing the files myself]
+
+
+==================================================
+SUMMARY - LAB 15
+==================================================
+I designed the chatbot frontend with Antigravity and changed its colour template many times. I fixed a 404 error by embedding the CSS and JavaScript into public/index.html, and my Antigravity limit was reached during the work. [add one sentence on the Vercel deployment]
 ==================================================
